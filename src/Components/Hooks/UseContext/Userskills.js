@@ -7,6 +7,7 @@ const Userskills = () => {
     <div>
         {skills.map((val) => (
              <p>{val}</p>
+             
         ))}
     </div>
   )
