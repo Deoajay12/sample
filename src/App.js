@@ -1,24 +1,29 @@
-import logo from './logo.svg';
+// import './App.css';
+// import Sample from './Components/sample/Sample';
+// import { DataProvider } from './Context/DataContext';
+
+// function App() {
+//   return (
+//     <DataProvider>
+//   <Sample />
+//   </DataProvider>
+//   );
+// }
+
+// export default App;
+
 import './App.css';
+import UserBasicInfo from './Components/Hooks/UseContext/UserBasicInfo';
+// import Form from './Components/Form/Form';
+import Sample from './Components/sample/Sample';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      {/* <Form /> */}
+      {/* <Sample /> */}
+      <UserBasicInfo />
+      </>
   );
 }
 

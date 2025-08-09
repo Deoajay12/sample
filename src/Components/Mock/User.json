@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "name": "Ajay Deo",
+  "username": "ajaydeo",
+  "email": "ajaydeo@example.com",
+  "phone": "+91-9876543210",
+  "address": {
+    "street": "MG Road",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "zip": "400001",
+    "country": "India"
+  },
+  "role": "Front-End Developer",
+  "skills": ["React", "JavaScript", "CSS", "HTML"],
+  "created_at": "2025-08-09T08:00:00Z"
+}
